@@ -25,7 +25,7 @@ export default function GoogleLoginButton() {
     return (
         <section className="w-full  max-w-5xl mx-auto bg-white rounded-3xl border border-black/5 shadow-[0_15px_50px_rgba(0,0,0,0.04)] overflow-hidden min-h-screen grid grid-cols-1 md:grid-cols-12 m-30">
 
-            <div className="md:col-span-5 relative w-full h-64 md:h-full bg-beige/20 overflow-hidden">
+            <div className="md:col-span-5 relative w-full h-64 md:h-full bg-beige/20 overflow-hidden" id="register">
                 <Image
                     fill
                     alt="Image-ilustrative"

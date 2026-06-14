@@ -2,7 +2,6 @@ import Link from 'next/link';
 import { FiUserPlus, FiPercent, FiGift, FiAward } from 'react-icons/fi';
 
 export default function ContentInitial() {
-    // Vantagens mapeadas para criar os mini-cards dinamicamente
     const advantages = [
         {
             id: 1,
@@ -49,7 +48,7 @@ export default function ContentInitial() {
                         </p>
 
                         <div className="pt-2">
-                            <Link href="/cadastro" className="inline-flex items-center justify-center gap-2 bg-black hover:bg-green text-white font-bold text-sm tracking-wide py-4 px-8 rounded-xl transition-all duration-300 hover:scale-[1.01] shadow-md hover:shadow-[0_4px_20px_rgba(31,166,90,0.2)] group">
+                            <Link href="#register" className="inline-flex items-center justify-center gap-2 bg-black hover:bg-green text-white font-bold text-sm tracking-wide py-4 px-8 rounded-xl transition-all duration-300 hover:scale-[1.01] shadow-md hover:shadow-[0_4px_20px_rgba(31,166,90,0.2)] group">
                                 <FiUserPlus size={16} className="transition-transform group-hover:rotate-12" />
                                 <span>Criar Minha Conta Grátis</span>
                             </Link>
