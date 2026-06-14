@@ -68,12 +68,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR" className={''}>
-      <body className="w-full h-full flex flex-col">{children}</body>
-      <Header />
-      <Chatbot />
-      <Footer />
-      <LoadingScreen />
+    <html lang="pt-BR">
+      <body>
+        <LoadingScreen>
+          <Header />
+          {children}
+          <Footer />
+          <Chatbot />
+        </LoadingScreen>
+      </body>
     </html>
   );
 }
