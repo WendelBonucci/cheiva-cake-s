@@ -64,8 +64,8 @@ export default async function ProductMain({ params }: ProductPageProps) {
     );
 
     return (
-        <section className="w-full min-h-screen flex items-center bg-white py-8 md:py-16">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section className="w-full min-h-screen bg-white pt-24 pb-8 md:pt-52">
+            <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
                 <div className="mb-8">
                     <Link href="/" className="inline-flex items-center gap-2 text-xs font-bold text-black/60 hover:text-green transition-colors group">
@@ -77,7 +77,7 @@ export default async function ProductMain({ params }: ProductPageProps) {
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
 
                     <div className="lg:col-span-6 w-full">
-                        <div className="relative w-full aspect-square bg-beige/20 rounded-2xl overflow-hidden border border-black/5 shadow-xs">
+                        <div className="relative w-full max-w-md mx-auto lg:max-w-none aspect-square bg-beige/20 rounded-2xl overflow-hidden border border-black/5 shadow-xs">
                             <Image
                                 src={productImage}
                                 fill

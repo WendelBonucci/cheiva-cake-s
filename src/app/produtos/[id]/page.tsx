@@ -10,7 +10,6 @@ export default async function Page({ params }: PageProps) {
 
     return (
         <main className="min-h-screen bg-white">
-            {/* Repassando os parâmetros corrigidos para o seu componente */}
             <ProductMain params={resolvedParams} />
         </main>
     );

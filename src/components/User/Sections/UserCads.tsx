@@ -23,18 +23,20 @@ export default function GoogleLoginButton() {
     }
 
     return (
-        <section className="w-full  max-w-5xl mx-auto bg-white rounded-3xl border border-black/5 shadow-[0_15px_50px_rgba(0,0,0,0.04)] overflow-hidden min-h-screen grid grid-cols-1 md:grid-cols-12 m-30">
+        <section className="w-full max-w-5xl mx-auto bg-white rounded-3xl border border-black/5 shadow-[0_15px_50px_rgba(0,0,0,0.04)] overflow-hidden min-h-screen grid grid-cols-1 md:grid-cols-12 my-10 px-0">
 
-            <div className="md:col-span-5 relative w-full h-64 md:h-full bg-beige/20 overflow-hidden" id="register">
+            <div
+                className="md:col-span-5 relative w-full aspect-[4/3] md:aspect-auto md:h-full bg-beige/20 overflow-hidden"
+                id="register"
+            >
                 <Image
                     fill
                     alt="Image-ilustrative"
                     src="/cheivacuser.png"
-                    className="object-cover transition-transform duration-700 hover:scale-102"
+                    className="object-cover"
                     priority
                     sizes="(max-width: 768px) 100vw, 400px"
                 />
-                <div className="absolute inset-0 bg-linear-to-t from-black/20 to-transparent" />
             </div>
 
             <div className="md:col-span-7 flex flex-col justify-center items-center px-6 py-10 md:px-16 md:py-12 bg-white">

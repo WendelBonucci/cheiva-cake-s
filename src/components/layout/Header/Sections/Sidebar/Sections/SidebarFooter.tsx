@@ -7,11 +7,11 @@ export default function SidebarFooter({ onClose, }: { onClose: () => void; }) {
         <div className="px-4 pb-6 pt-4 border-t border-black/5 bg-white">
             <div className="space-y-3">
 
-                <Link href="/" onClick={onClose}
+                <Link href="/user" onClick={onClose}
                     className="flex items-center justify-center gap-2 w-full px-4 py-3.5 rounded-xl text-sm font-bold tracking-wide text-white bg-yellow 
                     hover:bg-yellow/90 active:scale-[0.99] transition-all shadow-[0_4px_15px_rgba(31,166,90,0.15)]">
                     <FiMessageSquare size={16} />
-                    <span>Encomendas via WhatsApp</span>
+                    <span>Cadastre-se</span>
                 </Link>
 
                 <div className="grid grid-cols-2 gap-2">
