@@ -2,6 +2,7 @@ import Carousel from "./Sections/Carousel/Carousel"
 import InformationBar from "./Sections/UI/InformationBar"
 import ContentIlustrative from "./Sections/UI/ContentIlustrative"
 import CardsProducts from "./Sections/Cards/CardsProducts"
+import CardsProducts2 from "./Sections/Cards/CardsProducts2"
 import About from "./Sections/AboutHome/About"
 
 export default function HomeMain() {
@@ -12,7 +13,8 @@ export default function HomeMain() {
             <InformationBar />
             <ContentIlustrative />
             <CardsProducts />
-            <About   />
+            <CardsProducts2 />
+            <About />
         </main>
     )
 }

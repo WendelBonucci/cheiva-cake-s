@@ -3,28 +3,29 @@ import Link from "next/link";
 import { FiArrowRight } from "react-icons/fi";
 import { getProducts } from "@/services/Product/Product";
 
-// Interface para garantir a consistência das propriedades vindas do banco
 interface ProductType {
     id: string;
     nome: string;
     preco: number | string;
     descricao?: string;
+    categoria: string; 
 }
 
 export default async function CardsProducts() {
-    // Tipamos explicitamente o retorno do Firebase
-    const products = (await getProducts()) as ProductType[];
+    const allProducts = (await getProducts()) as ProductType[];
 
-    // 1. Mapeamento de Imagens Locais usando o ID do documento no Firebase
+    // 2. Filtramos em tempo de execução para manter apenas a categoria desejada
+    // (O .toLowerCase() previne que erros de digitação como 'Bolos' ou 'BOLO' quebrem o filtro)
+    const cakeProducts = allProducts.filter(
+        (product) => product.categoria?.toLowerCase() === "bolos"
+    );
+
     const localImages: Record<string, string> = {
         "4xmSmhkRPw60BaHTBplN": "/bolodechocolate.png",
         "Vj3uoWiYqIeyyauvxqfP": "/bolodelimao.png",
         "pdNbqvN8SIeYFRzu8WV7": "/bolodemorango.png",
         "HLh9oRtWMVEk6eoPmzei": "/bolodechocolatebranco.png",
         "2Y57eQdPBCPwjQvdyfB1": "/bolokitkat.png",
-        "6YXAPo4a5tPP3cSkET1m": "/pudim.png",
-        "GpiFsumGRspl7wMTBqjl": "/deliciademorango.png",
-        "L3RoeNpc3x1PdUpiaQew": "/deliciaabacaxi.png",
     };
 
     const defaultImage = "/produtos/placeholder-cake.png";
@@ -44,7 +45,7 @@ export default async function CardsProducts() {
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 xl:gap-8">
-                    {products.map((product) => {
+                    {cakeProducts.map((product) => {
                         const productImage = localImages[product.id] || defaultImage;
 
                         const formattedPrice =
@@ -93,6 +94,13 @@ export default async function CardsProducts() {
                         );
                     })}
                 </div>
+
+                {cakeProducts.length === 0 && (
+                    <p className="text-center text-sm text-black/40 font-medium mt-8">
+                        Nenhum bolo artesanal disponível no momento.
+                    </p>
+                )}
+
             </div>
         </section>
     );

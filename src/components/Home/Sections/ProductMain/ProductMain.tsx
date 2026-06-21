@@ -112,6 +112,7 @@ export default async function ProductMain({ params }: ProductPageProps) {
                             <p className="text-sm md:text-base text-black/70 leading-relaxed font-medium">
                                 {product.descricao || "Nossos doces são preparados com ingredientes selecionados de alta qualidade, garantindo sabor fresco e textura inigualável para o seu dia."}
                             </p>
+                            <p>{product.categoria}</p>
                         </div>
 
                         <div className="grid grid-cols-2 gap-3 bg-beige/20 p-4 rounded-xl border border-beige/50">
