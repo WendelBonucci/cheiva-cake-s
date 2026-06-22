@@ -43,7 +43,7 @@ export default function About() {
                                 <Image
                                     className="object-cover transition-transform duration-700 hover:scale-102"
                                     alt="Detalhe do trabalho artesanal na Cheiva Cakes"
-                                    src="/cheiva.png"
+                                    src="/imageIlustratives/cheiva.png"
                                     width={400}
                                     height={600}
                                     priority

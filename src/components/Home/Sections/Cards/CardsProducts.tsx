@@ -21,11 +21,14 @@ export default async function CardsProducts() {
     );
 
     const localImages: Record<string, string> = {
-        "4xmSmhkRPw60BaHTBplN": "/bolodechocolate.png",
-        "Vj3uoWiYqIeyyauvxqfP": "/bolodelimao.png",
-        "pdNbqvN8SIeYFRzu8WV7": "/bolodemorango.png",
-        "HLh9oRtWMVEk6eoPmzei": "/bolodechocolatebranco.png",
-        "2Y57eQdPBCPwjQvdyfB1": "/bolokitkat.png",
+        "4xmSmhkRPw60BaHTBplN": "/imageProduct/bolodechocolate.png",
+        "Vj3uoWiYqIeyyauvxqfP": "/imageProduct/bolodelimao.png",
+        "pdNbqvN8SIeYFRzu8WV7": "/imageProduct/bolodemorango.png",
+        "HLh9oRtWMVEk6eoPmzei": "/imageProduct/bolodechocolatebranco.png",
+        "2Y57eQdPBCPwjQvdyfB1": "/imageProduct/bolokitkat.png",
+        "vBlmegXkEEya3m7jWF0w": "/imageProduct/bolodepistache.png",
+        "Oi1hEe4llozPewUr7zEp": "/imageProduct/bolodecenoura.png",
+        "d8OUPjj9UGG6lPvulAWO": "/imageProduct/boloredvelvet.png",
     };
 
     const defaultImage = "/produtos/placeholder-cake.png";

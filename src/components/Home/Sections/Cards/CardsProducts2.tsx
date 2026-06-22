@@ -22,9 +22,9 @@ export default async function CardsProducts() {
 
     // Mapeamento de Imagens Locais usando o ID do documento no Firebase
     const localImages: Record<string, string> = {
-        "6YXAPo4a5tPP3cSkET1m": "/pudim.png",
-        "GpiFsumGRspl7wMTBqjl": "/deliciademorango.png",
-        "L3RoeNpc3x1PdUpiaQew": "/deliciaabacaxi.png",
+        "6YXAPo4a5tPP3cSkET1m": "/imageProduct/pudim.png",
+        "GpiFsumGRspl7wMTBqjl": "/imageProduct/deliciademorango.png",
+        "L3RoeNpc3x1PdUpiaQew": "/imageProduct/deliciaabacaxi.png",
     };
 
     const defaultImage = "/produtos/placeholder-cake.png";
