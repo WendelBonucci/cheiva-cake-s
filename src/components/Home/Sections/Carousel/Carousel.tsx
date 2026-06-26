@@ -15,7 +15,7 @@ export default function Carousel() {
     }
 
     const bannerItems: CarouselType[] = [
-        { id: 1, desktopImage: '/imageBanner/slide01.png', mobileImage: '/mobile01.png', alt: 'Destaque Bolos Caseiros' },
+        { id: 1, desktopImage: '/imageBanner/slide-01.png', mobileImage: '/mobile01.png', alt: 'Destaque Bolos Caseiros' },
         { id: 2, desktopImage: '/imageBanner/slide02.png', mobileImage: '/mobile02.png', alt: 'Sobremesas Especiais' },
         { id: 3, desktopImage: '/imageBanner/slide03.png', mobileImage: '/mobile03.png', alt: 'Faça seu Pedido' },
     ]
