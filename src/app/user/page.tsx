@@ -1,9 +1,5 @@
-import UserMain from "@/components/User/UserMain"
-
-export default function page() {
-    return (
-        <main className=''>
-            <UserMain />
-        </main>
-    )
+import Account from "@/components/Account";
+export const metadata = { title: "Minha conta", robots: { index: false } };
+export default function Page() {
+  return <Account />;
 }
