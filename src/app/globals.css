@@ -496,3 +496,45 @@ button:disabled {
     transition: none;
   }
 }
+.inspire {
+  background: #faeee9;
+}
+.occasions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-top: 34px;
+}
+.occasions .photo {
+  background: #fffcf9;
+  aspect-ratio: 1.15;
+}
+.occasions a:hover img {
+  transform: scale(1.05);
+}
+.occasions h3 {
+  font:
+    normal 28px Georgia,
+    serif;
+  letter-spacing: -0.03em;
+}
+.occasions p {
+  margin: 6px 0 12px;
+}
+.occasions strong {
+  font-size: 14px;
+  color: var(--berry);
+}
+.narrow summary {
+  font-weight: 600;
+  padding-right: 42px;
+}
+@media (max-width: 730px) {
+  .occasions {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .occasions .photo {
+    aspect-ratio: 1.4;
+  }
+}
